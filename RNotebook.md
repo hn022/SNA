@@ -1,7 +1,3 @@
----
-title: "RNotebook"
-output: html_document
----
 
 ```{r Gesamnetzwerk erstellen, message=FALSE, warning=FALSE, include=FALSE, paged.print=TRUE}
 
